@@ -1,0 +1,26 @@
+diff --git a/Sources/BuildScripts/XCFrameworkBuild/main.swift b/Sources/BuildScripts/XCFrameworkBuild/main.swift
+index 47d59e7..32d7b30 100644
+--- a/Sources/BuildScripts/XCFrameworkBuild/main.swift
++++ b/Sources/BuildScripts/XCFrameworkBuild/main.swift
+@@ -32,7 +32,7 @@ enum Library: String, CaseIterable, BuildLibrary {
+         case .spirvcross:  // parsing and converting SPIR-V to other shader languages.
+             return "vulkan-sdk-1.4.309.0"
+         case .libplacebo:
+-            return "v7.360.1"
++            return "v7.387.0"
+         }
+     }
+ 
+diff --git a/docs/Package.template.swift b/docs/Package.template.swift
+index 6b93d09..42831e6 100644
+--- a/docs/Package.template.swift
++++ b/docs/Package.template.swift
+@@ -4,7 +4,7 @@ import PackageDescription
+ 
+ let package = Package(
+     name: "libplacebo",
+-    platforms: [.macOS(.v11), .iOS(.v14), .tvOS(.v14)],
++    platforms: [.macOS(.v12), .iOS(.v15), .tvOS(.v15)],
+     products: [
+         .library(
+             name: "Libplacebo", 
